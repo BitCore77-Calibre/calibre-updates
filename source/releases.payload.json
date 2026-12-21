@@ -4,17 +4,17 @@
    "min_version": null,
    "channels": {
     "stable": {
-     "version": "0.8.1",
+     "version": "0.8.2",
      "required": false,
      "reason": null,
-     "notes_url": "https://github.com/BitCore77-Calibre/calibre-updates/blob/main/notes/calibre-wallet-0.8.1.md",
+     "notes_url": "https://github.com/BitCore77-Calibre/calibre-updates/blob/main/notes/calibre-wallet-0.8.2.md",
      "files": [
       {
        "platform": "linux-x86_64-deb",
-       "name": "calibre-wallet_0.8.1_amd64.deb",
-       "url": "https://github.com/BitCore77-Calibre/calibre-wallet-releases/releases/download/v0.8.1/calibre-wallet_0.8.1_amd64.deb",
-       "sha256": "b868a64d29396dd690ed9ee217499f88c6edcfccdeaa4fa7b71d200c670ac9b8",
-       "size": 101728380
+       "name": "calibre-wallet_0.8.2_amd64.deb",
+       "url": "https://github.com/BitCore77-Calibre/calibre-wallet-releases/releases/download/v0.8.2/calibre-wallet_0.8.2_amd64.deb",
+       "sha256": "faa2a275fecbd0f0712e8e39d6de2adfadcc4f4aef4607aa5176501f30174d23",
+       "size": 103388996
       }
      ],
      "rollout": {
